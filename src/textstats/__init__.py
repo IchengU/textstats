@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from textstats!")
+"""文本统计工具包。"""
