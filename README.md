@@ -1,5 +1,7 @@
 # textstats
 
+[![CI](https://github.com/IchengU/textstats/actions/workflows/ci.yml/badge.svg)](https://github.com/IchengU/textstats/actions/workflows/ci.yml)
+
 统计文本文件的小工具：非空白字符数、不同单词数、出现最多的 5 个词。
 
 ## 环境要求
